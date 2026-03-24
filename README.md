@@ -8,3 +8,5 @@ This is a practice project for the Multiplatform Mobile Software Engineering in 
 ## Files
 - ecg-notes.txt: Notes on ECG signal processing
 - imaging-notes.txt: Notes on medical imaging modalities
+- Blockchain app development
+
